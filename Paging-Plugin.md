@@ -1,1 +1,0 @@
-This page is about the paging plugin
