@@ -1,4 +1,5 @@
-Why read this? If you use list.js often and need filter functions but don't want to write a filter function every-time, this page is for you.
+**Why read this?** 
+If you use list.js often and need filter functions but don't want to write a filter function every-time, this page is for you.
 
 Background: I use a HTML templating engine (Rain TPL) and have 'object' templates. This is an object-oriented approach where there are many small 'object' templates and these objects are called as and when needed. Many objects give shape to a webpage or an app or whatever.
 
