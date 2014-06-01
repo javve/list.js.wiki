@@ -74,7 +74,7 @@ $J('[data-listjs="enabled"]').each(function(){
 	
 	var list	=	new List(this.id, options);
 		
-	$J('a[data-list-filter="enabled"][data-list-filter-target='+this.id+']').click(function(){
+	$J('a[data-list-filter="enabled"][data-list-filter-target="'+this.id+'"]').click(function(){
 		
 		var self		=	$J(this);
 		var remove 		=	self.attr('data-list-filter-remove');
