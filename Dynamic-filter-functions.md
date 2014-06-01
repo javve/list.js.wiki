@@ -11,9 +11,9 @@ Solution: Dynamically create filters given a column, compare-operation and compa
 
 **Example**
 
-Example of list
+Example of a list:
 ```HTML
-<ul id="list-1" class="list" data-cols="["fname", "lname", "somecolumn"]">
+<ul id="list-1" class="list" data-cols='["fname", "lname", "somecolumn"]'>
     <li><h3><span class="fname">Jack</span><span class="lname">Storm</span></h3>
         <p class="somecolumn">Some value</p>
     </li>
