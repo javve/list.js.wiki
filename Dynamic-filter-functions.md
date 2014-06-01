@@ -12,8 +12,8 @@ Example of a filter list (A button drop-down with two filters):
 	<button type="button" class="btn btn-default dropdown-toggle padL20 padR20" data-toggle="dropdown" data-tooltip="Click to view filters" data-hasqtip="485" aria-describedby="qtip-485"><i class="fa fa-filter"></i> Filter</button>
 	<ul class="dropdown-menu" role="menu">
 		<li><a href="#" data-list-filter="enabled" data-list-filter-target="list-1" data-list-filter-remove="true">Show all</a></li>
-		<li><a href="#" data-list-filter="enabled" data-list-filter-target="list-1" data-list-filter-column="fname" data-list-filter-compare="==" data-list-filter-value="not">States where co-ordinators unassigned</a></li>
-		<li><a href="#" data-list-filter="enabled" data-list-filter-target="list-1" data-list-filter-column="fname" data-list-filter-compare="!=" data-list-filter-value="not">States where co-ordinator assigned</a></li>
+		<li><a href="#" data-list-filter="enabled" data-list-filter-target="list-1" data-list-filter-column="fname" data-list-filter-compare="==" data-list-filter-value="jack">States where co-ordinators unassigned</a></li>
+		<li><a href="#" data-list-filter="enabled" data-list-filter-target="list-1" data-list-filter-column="fname" data-list-filter-compare="!=" data-list-filter-value="jack">States where co-ordinator assigned</a></li>
 	</ul>
 </div>
 ```
